@@ -1,0 +1,632 @@
+
+/* ========================================
+   1. CONFIGURAÇÕES GERAIS
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    letter-spacing: 0.3px;
+    color: #ffffff;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    background:
+        radial-gradient(white 1px, transparent 1px),
+        radial-gradient(#8b5cf6 1px, transparent 1px),
+        linear-gradient(135deg, #050816, #0b1026, #17113b);
+
+    background-size:
+        80px 80px,
+        120px 120px,
+        cover;
+
+    background-position:
+        0 0,
+        40px 40px,
+        center;
+}
+
+::selection {
+    background: #7c3aed;
+    color: #ffffff;
+}
+
+
+/* ========================================
+   2. CABEÇALHO
+======================================== */
+
+header {
+    text-align: center;
+    padding: 45px 20px;
+    background: rgba(10, 15, 40, 0.85);
+    border-bottom: 1px solid rgba(139, 92, 246, 0.5);
+    box-shadow: 0 5px 25px rgba(139, 92, 246, 0.2);
+}
+
+header h1 {
+    margin-bottom: 12px;
+    color: #c4b5fd;
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+    text-shadow:
+        0 0 10px #8b5cf6,
+        0 0 25px #6366f1;
+}
+
+header p {
+    color: #a5b4fc;
+    font-size: 1.1rem;
+    letter-spacing: 1.5px;
+}
+
+
+/* ========================================
+   3. CONTEÚDO PRINCIPAL
+======================================== */
+
+main {
+    width: 90%;
+    max-width: 900px;
+    margin: 50px auto;
+    flex: 1;
+}
+
+main section {
+    position: relative;
+    overflow: hidden;
+
+    padding: 35px;
+    margin-bottom: 30px;
+
+    background: rgba(15, 23, 55, 0.85);
+    border: 1px solid rgba(139, 92, 246, 0.35);
+    border-radius: 18px;
+
+    box-shadow: 0 0 25px rgba(99, 102, 241, 0.12);
+    backdrop-filter: blur(8px);
+}
+
+main section h2 {
+    margin-bottom: 25px;
+    color: #c4b5fd;
+    font-size: 1.8rem;
+    letter-spacing: 0.8px;
+    text-align: center;
+
+    text-shadow: 0 0 12px rgba(139, 92, 246, 0.6);
+}
+
+/* Brilho decorativo das seções */
+
+.catalogo-signos::before,
+.resultado-signo::before,
+main > section:first-child::before {
+    content: "";
+    position: absolute;
+    top: -100px;
+    left: -100px;
+
+    width: 200px;
+    height: 200px;
+
+    background: radial-gradient(
+        circle,
+        rgba(99, 102, 241, 0.16),
+        transparent 70%
+    );
+
+    pointer-events: none;
+}
+
+
+/* ========================================
+   4. FORMULÁRIO DE CONSULTA
+======================================== */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+form label {
+    color: #cbd5ff;
+    font-size: 1rem;
+}
+
+form input[type="date"] {
+    width: 100%;
+    padding: 14px;
+
+    background: #0b1026;
+    color: #ffffff;
+
+    border: 1px solid #6366f1;
+    border-radius: 10px;
+
+    font-size: 1rem;
+    outline: none;
+}
+
+form input[type="date"]:focus {
+    border-color: #a78bfa;
+    box-shadow: 0 0 12px rgba(167, 139, 250, 0.5);
+}
+
+form button {
+    padding: 14px;
+
+    background: linear-gradient(90deg, #7c3aed, #4f46e5);
+    color: #ffffff;
+
+    border: none;
+    border-radius: 10px;
+
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+form button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 18px rgba(139, 92, 246, 0.6);
+}
+
+
+/* ========================================
+   5. CATÁLOGO DE SIGNOS
+======================================== */
+
+.catalogo-signos {
+    text-align: center;
+}
+
+.catalogo-signos h2 {
+    margin-bottom: 25px;
+}
+
+.grade-signos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.card-signo {
+    position: relative;
+    overflow: hidden;
+
+    padding: 22px 12px;
+
+    background: linear-gradient(
+        145deg,
+        rgba(30, 41, 90, 0.9),
+        rgba(20, 20, 55, 0.95)
+    );
+
+    border: 1px solid rgba(129, 140, 248, 0.4);
+    border-radius: 14px;
+
+    color: #cbd5ff;
+    font-size: 1.1rem;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+
+    cursor: pointer;
+    box-shadow: 0 0 12px rgba(99, 102, 241, 0.12);
+
+    transition: 0.3s;
+}
+
+.card-signo:hover {
+    transform: translateY(-5px);
+
+    border-color: #a78bfa;
+    color: #ffffff;
+
+    background: linear-gradient(
+        145deg,
+        rgba(67, 56, 202, 0.8),
+        rgba(49, 46, 129, 0.95)
+    );
+
+    box-shadow: 0 0 20px rgba(139, 92, 246, 0.45);
+}
+
+/* Efeito de brilho ao passar o mouse */
+
+.card-signo::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+
+    width: 50%;
+    height: 100%;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.12),
+        transparent
+    );
+
+    transform: skewX(-25deg);
+    transition: 0.6s;
+}
+
+.card-signo:hover::after {
+    left: 150%;
+}
+
+/* Signo selecionado */
+
+.card-signo.selecionado {
+    background: linear-gradient(
+        145deg,
+        rgba(109, 40, 217, 0.95),
+        rgba(49, 46, 129, 0.95)
+    );
+
+    border: 1px solid #c4b5fd;
+    color: #ffffff;
+
+    box-shadow:
+        0 0 12px rgba(167, 139, 250, 0.7),
+        0 0 25px rgba(99, 102, 241, 0.4);
+
+    transform: translateY(-4px);
+}
+
+
+/* ========================================
+   6. PAINEL DE INFORMAÇÕES
+======================================== */
+
+.painel-signo {
+    position: relative;
+
+    margin-top: 30px;
+    padding: 35px 25px;
+
+    text-align: center;
+
+    background: linear-gradient(
+        145deg,
+        rgba(49, 46, 129, 0.45),
+        rgba(15, 23, 55, 0.95)
+    );
+
+    border: 1px solid rgba(167, 139, 250, 0.6);
+    border-radius: 18px;
+
+    box-shadow:
+        0 0 20px rgba(139, 92, 246, 0.25),
+        0 0 35px rgba(59, 130, 246, 0.12),
+        inset 0 0 25px rgba(139, 92, 246, 0.08);
+}
+
+/* Mantém o painel oculto até a seleção de um signo */
+
+.painel-signo[hidden] {
+    display: none;
+}
+
+.painel-simbolo {
+    margin-bottom: 15px;
+
+    color: #c4b5fd;
+    font-size: 4rem;
+
+    text-shadow: 0 0 15px #8b5cf6;
+
+    animation: flutuar 3s ease-in-out infinite;
+}
+
+.painel-signo h3 {
+    margin-bottom: 15px;
+
+    color: #c4b5fd;
+    font-size: 1.8rem;
+}
+
+.painel-signo p {
+    margin-bottom: 10px;
+
+    color: #cbd5e1;
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+/* Botão de fechar */
+
+.fechar-painel {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+
+    background: transparent;
+    border: none;
+
+    color: #c4b5fd;
+    font-size: 2rem;
+
+    cursor: pointer;
+}
+
+.fechar-painel:hover {
+    color: #ffffff;
+    text-shadow: 0 0 12px #a78bfa;
+}
+
+
+/* ========================================
+   7. RESULTADO DA CONSULTA POR DATA
+======================================== */
+
+.resultado-signo {
+    margin-top: 30px;
+    padding: 35px 25px;
+
+    text-align: center;
+
+    background: linear-gradient(
+        145deg,
+        rgba(49, 46, 129, 0.45),
+        rgba(30, 27, 75, 0.85)
+    );
+
+    border: 1px solid rgba(167, 139, 250, 0.6);
+    border-top: 5px solid #5b3f8c;
+    border-radius: 20px;
+
+    box-shadow:
+        0 0 20px rgba(139, 92, 246, 0.25),
+        inset 0 0 20px rgba(99, 102, 241, 0.1);
+}
+
+.simbolo-signo {
+    margin-bottom: 20px;
+
+    color: #c4b5fd;
+    font-size: 5rem;
+
+    text-shadow:
+        0 0 10px #a78bfa,
+        0 0 25px #8b5cf6;
+}
+
+.resultado-signo h2 {
+    margin-bottom: 15px;
+
+    color: #c4b5fd;
+    font-size: 2rem;
+}
+
+.resultado-signo p {
+    color: #cbd5e1;
+    font-size: 1.05rem;
+    line-height: 1.6;
+}
+
+/* Botão para realizar uma nova consulta */
+
+main > p {
+    margin: 25px 0;
+    text-align: center;
+}
+
+main > p a {
+    display: inline-block;
+
+    padding: 12px 25px;
+
+    background: linear-gradient(90deg, #4338ca, #7c3aed);
+    color: #ffffff;
+
+    text-decoration: none;
+    border: 1px solid #a78bfa;
+    border-radius: 10px;
+
+    font-weight: bold;
+
+    box-shadow: 0 0 15px rgba(124, 58, 237, 0.3);
+
+    transition: 0.3s;
+}
+
+main > p a:hover {
+    background: linear-gradient(90deg, #6366f1, #9333ea);
+    box-shadow: 0 0 22px rgba(139, 92, 246, 0.7);
+    transform: translateY(-3px);
+}
+
+
+/* ========================================
+   8. ANIMAÇÕES
+======================================== */
+
+.painel-signo:not([hidden]) {
+    animation: aberturaMagica 0.7s ease-out;
+}
+
+@keyframes aberturaMagica {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.97);
+        filter: brightness(1.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+        filter: brightness(1);
+    }
+}
+
+@keyframes flutuar {
+    0%, 100% {
+        transform: translateY(0);
+        text-shadow: 0 0 10px #8b5cf6;
+    }
+
+    50% {
+        transform: translateY(-7px);
+
+        text-shadow:
+            0 0 15px #a78bfa,
+            0 0 30px #6366f1;
+    }
+}
+
+
+/* ========================================
+   9. ACESSIBILIDADE
+======================================== */
+
+/* Destaque ao navegar pelos cartões com o teclado */
+
+.card-signo:focus-visible {
+    outline: 3px solid #c4b5fd;
+    outline-offset: 5px;
+
+    box-shadow:
+        0 0 12px rgba(167, 139, 250, 0.8),
+        0 0 25px rgba(99, 102, 241, 0.5);
+}
+
+/* Destaque ao navegar pelo botão de fechar */
+
+.fechar-painel:focus-visible {
+    outline: 2px solid #c4b5fd;
+    outline-offset: 4px;
+}
+
+/* Respeita a preferência por movimento reduzido */
+
+@media (prefers-reduced-motion: reduce) {
+    .painel-signo:not([hidden]),
+    .painel-simbolo {
+        animation: none;
+    }
+}
+
+
+/* ========================================
+   10. RODAPÉ
+======================================== */
+
+footer {
+    margin-top: auto;
+    padding: 22px 15px;
+
+    background: rgba(5, 8, 22, 0.9);
+
+    border-top: 1px solid rgba(99, 102, 241, 0.45);
+
+    box-shadow: 0 -5px 20px rgba(99, 102, 241, 0.12);
+
+    text-align: center;
+    font-size: 0.85rem;
+}
+
+footer p {
+    color: #a5b4fc;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+
+/* ========================================
+   11. RESPONSIVIDADE
+======================================== */
+
+@media (max-width: 600px) {
+
+    /* Cabeçalho */
+
+    header {
+        padding: 30px 15px;
+    }
+
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    header p {
+        font-size: 0.95rem;
+    }
+
+    /* Conteúdo principal */
+
+    main {
+        width: 92%;
+        margin: 30px auto;
+    }
+
+    main section {
+        padding: 22px 16px;
+    }
+
+    main section h2 {
+        font-size: 1.5rem;
+    }
+
+    /* Catálogo */
+
+    .grade-signos {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .card-signo {
+        padding: 18px 8px;
+        font-size: 0.95rem;
+    }
+
+    /* Resultado */
+
+    .simbolo-signo {
+        font-size: 4rem;
+    }
+
+    .resultado-signo h2 {
+        font-size: 1.6rem;
+    }
+
+    .resultado-signo p {
+        font-size: 0.95rem;
+    }
+
+    /* Painel */
+
+    .painel-simbolo {
+        font-size: 3.5rem;
+    }
+
+    .painel-signo h3 {
+        font-size: 1.5rem;
+    }
+
+    /* Rodapé */
+
+    footer {
+        padding: 18px 10px;
+    }
+}

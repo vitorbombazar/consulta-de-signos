@@ -1,0 +1,148 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+<signos>
+    <signo>
+        <nome>Áries</nome>
+        <inicio>
+            <dia>21</dia>
+            <mes>3</mes>
+        </inicio>
+        <fim>
+            <dia>20</dia>
+            <mes>4</mes>
+        </fim>
+    </signo>
+
+    <signo>
+        <nome>Touro</nome>
+        <inicio>
+            <dia>21</dia>
+            <mes>4</mes>
+        </inicio>
+        <fim>
+            <dia>20</dia>
+            <mes>5</mes>
+        </fim>
+    </signo>
+
+    <signo>
+        <nome>Gêmeos</nome>
+        <inicio>
+            <dia>21</dia>
+            <mes>5</mes>
+        </inicio>
+        <fim>
+            <dia>20</dia>
+            <mes>6</mes>
+        </fim>
+    </signo>
+
+    <signo>
+        <nome>Câncer</nome>
+        <inicio>
+            <dia>21</dia>
+            <mes>6</mes>
+        </inicio>
+        <fim>
+            <dia>22</dia>
+            <mes>7</mes>
+        </fim>
+    </signo>
+
+    <signo>
+        <nome>Leão</nome>
+        <inicio>
+            <dia>23</dia>
+            <mes>7</mes>
+        </inicio>
+        <fim>
+            <dia>22</dia>
+            <mes>8</mes>
+        </fim>
+    </signo>
+
+    <signo>
+        <nome>Virgem</nome>
+        <inicio>
+            <dia>23</dia>
+            <mes>8</mes>
+        </inicio>
+        <fim>
+            <dia>22</dia>
+            <mes>9</mes>
+        </fim>
+    </signo>
+
+    <signo>
+        <nome>Libra</nome>
+        <inicio>
+            <dia>23</dia>
+            <mes>9</mes>
+        </inicio>
+        <fim>
+            <dia>22</dia>
+            <mes>10</mes>
+        </fim>
+    </signo>
+
+    <signo>
+        <nome>Escorpião</nome>
+        <inicio>
+            <dia>23</dia>
+            <mes>10</mes>
+        </inicio>
+        <fim>
+            <dia>21</dia>
+            <mes>11</mes>
+        </fim>
+    </signo>
+
+    <signo>
+        <nome>Sagitário</nome>
+        <inicio>
+            <dia>22</dia>
+            <mes>11</mes>
+        </inicio>
+        <fim>
+            <dia>21</dia>
+            <mes>12</mes>
+        </fim>
+    </signo>
+
+    <signo>
+        <nome>Capricórnio</nome>
+        <inicio>
+            <dia>22</dia>
+            <mes>12</mes>
+        </inicio>
+        <fim>
+            <dia>20</dia>
+            <mes>1</mes>
+        </fim>
+    </signo>
+
+    <signo>
+        <nome>Aquário</nome>
+        <inicio>
+            <dia>21</dia>
+            <mes>1</mes>
+        </inicio>
+        <fim>
+            <dia>19</dia>
+            <mes>2</mes>
+        </fim>
+    </signo>
+
+    <signo>
+        <nome>Peixes</nome>
+        <inicio>
+            <dia>20</dia>
+            <mes>2</mes>
+        </inicio>
+        <fim>
+            <dia>20</dia>
+            <mes>3</mes>
+        </fim>
+    </signo>
+</signos>
