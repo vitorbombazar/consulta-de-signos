@@ -60,6 +60,10 @@ http://localhost/consulta-de-signos/
 
 Este projeto foi desenvolvido como parte do processo de aprendizagem em Engenharia de Software, permitindo praticar conceitos de desenvolvimento web, integração entre tecnologias, manipulação de arquivos XML e organização de código.
 
+## 🖥️ Demonstração do projeto
+
+![Tela inicial do Consulta de Signos](screenshots/consulta-de-signos.jpg)
+
 ---
 
 Desenvolvido por **Vitor Bombazar**.
